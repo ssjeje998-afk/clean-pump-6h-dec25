@@ -12,7 +12,8 @@ funds, ranked by net PnL over a future 6-hour pump.fun window.
 
 ## Strategy
 
-Clean variant of the same family: slightly smaller tickets, +18% take-profit, -15% stop, 30-minute time stop, stricter flow filter.
+Clean variant of the same family: slightly smaller tickets, +18% take-profit,
+-15% stop, 30-minute time stop, stricter flow filter.
 
 - Rolling 1/3/10-minute price and signed-flow windows are tracked per curve
   from the delivered batches only.
